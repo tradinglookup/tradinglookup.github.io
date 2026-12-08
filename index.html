@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TradingLookup open datasets: 38 public files, CC BY 4.0</title>
-<meta name="description" content="38 free CC BY 4.0 datasets from TradingLookup, including CFD providers' own retail loss-rate disclosures, a weekly small-trader positioning gauge built from CFTC Commitments of Traders data, ledgers for prop firms, brokers and crypto exchanges, and official-source market data tools.">
+<title>TradingLookup open datasets: 40 public files, CC BY 4.0</title>
+<meta name="description" content="40 free CC BY 4.0 datasets from TradingLookup, including CFD providers' own retail loss-rate disclosures, a weekly small-trader positioning gauge built from CFTC Commitments of Traders data, ledgers for prop firms, brokers and crypto exchanges, Black Friday 2026 scorecard, Monte Carlo pass probability study, and official-source market data tools.">
 <link rel="canonical" href="https://tradinglookup.github.io/">
 <style>
   :root { --ink: #1b1f24; --muted: #57606a; --line: #d0d7de; --bg: #ffffff; --soft: #f6f8fa; --link: #0b57d0; }
@@ -40,13 +40,13 @@
 </header>
 
 <main>
-  <p>We publish 38 public datasets as free, machine-readable files under CC BY 4.0. Two of them are written up in detail below: the loss figures that CFD providers are required to print about their own retail clients, and a weekly 0 to 100 reading of how heavily small traders lean long or short, built from the US futures regulator's Commitments of Traders report. The rest are listed after that, each with a short description and a link to its page or file on tradinglookup.com. Every row says where it came from and when.</p>
+  <p>We publish 40 public datasets as free, machine-readable files under CC BY 4.0. Two of them are written up in detail below: the loss figures that CFD providers are required to print about their own retail clients, and a weekly 0 to 100 reading of how heavily small traders lean long or short, built from the US futures regulator's Commitments of Traders report. The rest are listed after that, each with a short description and a link to its page or file on tradinglookup.com. Every row says where it came from and when.</p>
 
-  <h2 id="catalog">The 38 datasets</h2>
+  <h2 id="catalog">The 40 datasets</h2>
   <ol class="catalog">
     <li><a href="#cfd">CFD loss rates</a></li>
     <li><a href="#crowd">Crowd Gauge (CFTC Commitments of Traders)</a></li>
-    <li><a href="#uk-crypto-licence-tracker">UK crypto licence tracker</a></li>
+    <li><a href="#uk-crypto-licence-tracker">UK crypto license tracker</a></li>
     <li><a href="#prop-firm-published-rates">Prop firm pass and payout rates</a></li>
     <li><a href="#futures-prop-us">US Futures Prop Access Ledger</a></li>
     <li><a href="#prop-fine-print">Fine Print Index (futures prop firms)</a></li>
@@ -82,6 +82,8 @@
     <li><a href="#state-of-retail-cfd-losses">State of retail CFD losses</a></li>
     <li><a href="#prop-firm-price-index">Prop Firm Price Index, November 2026</a></li>
     <li><a href="#state-of-prop-firms">State of prop firms</a></li>
+    <li><a href="#black-friday-2026-scorecard">Black Friday 2026 Prop Firm Forecast Scorecard</a></li>
+    <li><a href="#monte-carlo-pass-rates">Monte Carlo Prop Firm Pass Probability Study</a></li>
   </ol>
 
   <h2 id="cfd">1. CFD loss rates</h2>
@@ -115,8 +117,8 @@
 
   <h3>What's in it (measured)</h3>
   <ul>
-    <li>19 futures markets (stock indices, metals, energy, currencies, dollar index, bitcoin and ether), weekly since 6 January 2006; crypto from 5 April 2019.</li>
-    <li>Latest reading, data as of 20 November 2026: composite 34.4 out of 100, shown as 34/100 on the Crowd Gauge page, "leaning short".</li>
+    <li>20 futures markets (stock indices, metals, energy, currencies, dollar index, bitcoin, ether, and solana), weekly since January 6, 2006; crypto from April 5, 2019.</li>
+    <li>Latest reading, data as of December 4, 2026: composite 25.43 out of 100, shown as 25/100 on the Crowd Gauge page, "leaning short" (1,092 weekly readings).</li>
     <li>A pre-registered backtest of whether extreme readings came before unusual returns, published with its result.</li>
   </ul>
 
@@ -251,7 +253,7 @@
   <p>License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source: <a href="https://tradinglookup.com/data/#india-brokerage">tradinglookup.com/data/#india-brokerage</a>.</p>
 
   <h2 id="brokers-forex">25. Forex and CFD Broker Ledger</h2>
-  <p>Minimum deposit, maximum leverage, spreads, platforms and swap-free accounts at 24 forex and CFD brokers, from their own pages.</p>
+  <p>Minimum deposit, maximum leverage, spreads, platforms and swap-free accounts at 33 tracked forex and CFD brokers (25 read as of November 9, 2026), from their own pages.</p>
   <p>License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source: <a href="https://tradinglookup.com/data/fx-brokers.csv">tradinglookup.com/data/fx-brokers.csv</a>.</p>
 
   <h2 id="changes">26. Data change log</h2>
@@ -306,13 +308,21 @@
   <p>Aggregates of TradingLookup's prop firm ledgers: published pass and payout rates, median evaluation prices, US access statements and how many key terms firms state.</p>
   <p>License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source: <a href="https://tradinglookup.com/data/state-of-prop-firms/">tradinglookup.com/data/state-of-prop-firms/</a>.</p>
 
+  <h2 id="black-friday-2026-scorecard">39. Black Friday 2026 Prop Firm Forecast Scorecard</h2>
+  <p>Pre-registered Black Friday 2026 sale forecasts scored against observed daily prop firm prices across 40 tracked firms (36 scored, 4 not scored; Brier score 0.3284 vs. 0.2807 pooled historical rate and 0.2500 coin flip), paired with daily price-check logs across 33 firms and 82 plans.</p>
+  <p>License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source: <a href="https://tradinglookup.com/prop-firms/black-friday/">tradinglookup.com/prop-firms/black-friday/</a>, <a href="https://tradinglookup.com/data/black-friday-2026-scorecard.csv">black-friday-2026-scorecard.csv</a>, and <a href="https://tradinglookup.com/data/black-friday-2026-scorecard.json">black-friday-2026-scorecard.json</a>.</p>
+
+  <h2 id="monte-carlo-pass-rates">40. Monte Carlo Prop Firm Pass Probability Study</h2>
+  <p>44,400,000 simulated evaluation paths across 148 prop firms (52 measured rules, 96 partial modeled; rules as of November 25, 2026) and 3 trader profiles (conservative 45% win rate, balanced 50% win rate, aggressive 55% win rate), reporting pass probability, funded-to-payout rate, and expected total cost to first payout.</p>
+  <p>License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source: <a href="https://tradinglookup.com/prop-firms/pass-probability-study/">tradinglookup.com/prop-firms/pass-probability-study/</a>, <a href="https://tradinglookup.com/data/monte-carlo-pass-rates.csv">monte-carlo-pass-rates.csv</a>, and <a href="https://tradinglookup.com/data/monte-carlo-pass-rates.json">monte-carlo-pass-rates.json</a>.</p>
+
   <h2 id="licence">License and credit</h2>
-  <p>All 38 datasets are released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Commercial use is fine. Please credit "TradingLookup" and link to the source page. The full catalog, file downloads and data tools are on the <a href="https://tradinglookup.com/data/">open data hub</a>.</p>
+  <p>All 40 datasets are released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Commercial use is fine. Please credit "TradingLookup" and link to the source page. The full catalog, file downloads and data tools are on the <a href="https://tradinglookup.com/data/">open data hub</a>.</p>
   <p>Spotted an error? Email <a href="mailto:hello@tradinglookup.com">hello@tradinglookup.com</a>.</p>
 </main>
 
 <footer>
-  <p>Figures in the CFD and Crowd Gauge sections are measured from the files as published (CFD data as of 6 October 2026; Crowd Gauge data as of 20 November 2026, from crowd-gauge-latest.json and the Crowd Gauge page). Information about public disclosures and positioning data, not investment advice.</p>
+  <p>Figures in the CFD and Crowd Gauge sections are measured from the files as published (CFD data as of October 6, 2026; Crowd Gauge data as of December 4, 2026, from crowd-gauge-latest.json and the Crowd Gauge page). Information about public disclosures and positioning data, not investment advice.</p>
 </footer>
 </body>
 </html>
